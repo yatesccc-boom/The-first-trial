@@ -17,7 +17,7 @@
 ## 我的学习目标
 
 1. 学会 GitHub 基础操作
-2. 学会用 GitHub 管理项目
+2. 学会用  GitHub 管理项目
 3. 以后把自己的 Python / 科研 / 副业项目放到 GitHub 上
 
 ## Project Log
